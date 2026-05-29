@@ -1,0 +1,9 @@
+node_modules/
+.next/
+out/
+dist/
+*.log
+npm.tgz
+package/
+screenshot-*.png
+.env*.local
